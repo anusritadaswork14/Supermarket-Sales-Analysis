@@ -2,9 +2,7 @@
 
 **Student:** Anusrita Das **|**
 **Organisation:** Sapphire IQ **|**
-**Project Type:** Exploratory Data Analysis and Dashboard Visualisation  
-**Tools Used:** Python, Pandas, NumPy, Matplotlib, Seaborn  
-**Environment:** Jupyter Notebook
+**Project Type:** Exploratory Data Analysis and Dashboard Visualisation **|** **Tools Used:** Python, Pandas, NumPy, Matplotlib, Seaborn  **|** **Environment:** Jupyter Notebook
 
 ## 1. Project Overview
 
