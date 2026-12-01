@@ -126,9 +126,9 @@ Based on the analysis, the following actions could be considered:
 
 The dashboard is provided as a static visual summary of the analysis.
 
-- Open `screenshots/dashboard.png` for a quick overview.
-- Open `screenshots/dashboard.pdf` for a document-friendly version.
-- Refer to the Jupyter Notebook for the complete Python workflow, data preparation, statistical analysis, and individual visualisations.
+- [Open Dashboard Image](screenshots/Supermarket_Sales_Dashboard.png) for a quick overview.
+- [Open Dashboard PDF](screenshots/Supermarket_Sales_Dashboard.pdf) for a document-friendly version.
+- Refer to the Jupyter Notebook [Open Jupyter Notebook](notebooks/Supermarket_Sales_Analysis_Final.ipynb) for the complete Python workflow, data preparation, statistical analysis, and individual visualisations.
 
 The charts are separate visualisations arranged together in a single dashboard layout. 
 
