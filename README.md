@@ -1,7 +1,7 @@
 # Supermarket Sales Analysis
 
-**Student:** Anusrita Das 
-**Organisation:** Sapphire IQ 
+**Student:** Anusrita Das **|**
+**Organisation:** Sapphire IQ **|**
 **Project Type:** Exploratory Data Analysis and Dashboard Visualisation  
 **Tools Used:** Python, Pandas, NumPy, Matplotlib, Seaborn  
 **Environment:** Jupyter Notebook
