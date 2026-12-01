@@ -1,63 +1,149 @@
 # Supermarket Sales Analysis
 
-A data analytics project developed as part of the Sapphire IQ Data Analytics Internship to explore supermarket sales performance, product categories, outlet characteristics, and statistical patterns.
+**Student:** Anusrita Das
+**Organisation:** Sapphire IQ
+**Project Type:** Exploratory Data Analysis and Dashboard Visualisation  
+**Tools Used:** Python, Pandas, NumPy, Matplotlib, Seaborn  
+**Environment:** Jupyter Notebook
 
-## Project Overview
+## 1. Project Overview
 
-The project focuses on analyzing supermarket sales data to understand product performance, compare sales across different outlet types and locations, and examine the relationship between product visibility and sales.
+This project analyses supermarket sales data to understand product performance, outlet performance, and sales distribution across different product and outlet categories.
 
-The analysis aims to transform raw sales data into meaningful business insights that can support inventory planning and business decision-making.
+The objective was to identify sales patterns, compare product categories, evaluate outlet characteristics, and explore relationships between variables using Python-based data analysis and visualisation.
 
-## Project Objectives
+The project also includes a consolidated dashboard that presents the key visualisations and findings in one view.
 
-1. **Overall Sales Performance:** Analyze total sales, average sales, product visibility, and key statistical measures.
-2. **Product Category and Sales Comparison:** Identify the highest- and lowest-performing product categories, compare category contributions, and evaluate sales across outlet types.
-3. **Outlet Performance and Sales Relationships:** Compare Low Fat and Regular product sales across outlets, examine product visibility against sales, and analyze category performance across outlet types.
-4. **Statistical Analysis of Sales:** Evaluate average, median, minimum, maximum, standard deviation, variance, outliers, and average sales across different business segments.
+## 2. Dataset
 
-## Tools and Technologies
+The dataset contains **8,523 records and 12 columns** covering product-level and outlet-level information.
 
-- Python
-- Pandas – Data manipulation and analysis
-- NumPy – Numerical calculations
-- Matplotlib – Data visualization
-- Jupyter Notebook – Analysis and documentation
+The dataset includes the following fields:
 
-**Why these tools?**
+- Item Identifier
+- Item Weight
+- Item Fat Content
+- Item Visibility
+- Item Type
+- Item MRP
+- Outlet Identifier
+- Outlet Establishment Year
+- Outlet Size
+- Outlet Location Type
+- Outlet Type
+- Sales
+- Rating
 
-Python libraries were used to clean, organize, summarize, and visualize the dataset. Pandas supported data manipulation and grouping, NumPy assisted with numerical analysis, and Matplotlib was used to create visual comparisons and statistical plots.
+*Note: Confirm the final column list against the original dataset before committing this README. The notebook's missing-value output shows 12 fields, so the list above should be checked for the exact field names.*
 
-## Methodology
+The analysis focused on:
+- Overall sales performance
+- Sales across product categories
+- Sales across outlet types and location tiers
+- Outlet size and establishment year comparisons
+- Item fat content and sales
+- Item visibility and its relationship with sales
+- Sales distribution and outlier analysis
 
-1. **Data Preparation:** Imported and inspected the dataset, identified missing values, handled missing item weights using median imputation, checked duplicate records, and standardized inconsistent product fat-content labels.
-2. **Sales Analysis:** Calculated total sales, average sales, highest and lowest sales, and product visibility.
-3. **Category and Outlet Comparison:** Used grouping and pivot tables to compare sales across product categories, outlet types, outlet sizes, and location tiers.
-4. **Sales Relationship Analysis:** Compared Low Fat and Regular product sales and examined the relationship between item visibility and sales using correlation and a scatter plot with a trendline.
-5. **Statistical Analysis:** Calculated median, standard deviation, variance, and used the Interquartile Range (IQR) method to identify potential sales outliers.
+## 3. Data Preparation
 
-## Key Findings
+The dataset was inspected and cleaned using Pandas before performing the analysis.
 
-- Total sales reached approximately **1,201,681.49** across 8,523 product records.
-- Average sales per record were approximately **140.99**.
-- Fruits and Vegetables recorded the highest total sales, while Seafood recorded the lowest.
-- The top four product categories contributed approximately **50.6%** of total sales.
-- Supermarket Type1 generated the highest total sales among outlet types.
-- Tier 3 outlets recorded the highest total sales among location tiers.
-- Low Fat products generated higher total sales than Regular products.
-- Item visibility and sales showed virtually no linear correlation, with a correlation coefficient of **-0.0013**.
-- The standard deviation of sales was approximately **62.28**. The IQR method identified no sales outliers.
+The following steps were carried out:
+
+- Checked missing values across all columns.
+- Identified **1,463 missing values** in the Item Weight column.
+- Handled missing Item Weight values using category-level median imputation, followed by the overall median where required.
+- Checked for duplicate records; **no duplicate records** were identified.
+- Standardised inconsistent labels in the Item Fat Content column.
+- Reviewed column data types and descriptive statistics.
+- Prepared the cleaned dataset for further analysis and visualisation.
+
+After preparation, the dataset contained 8,523 records, 16 product categories, and 4 outlet types.
+
+## 4. KPI Definitions
+
+The following metrics were used to summarise the dataset:
+
+| KPI | Definition |
+|---|---|
+| Total Records | Count of rows in the dataset |
+| Total Sales | Sum of the Sales column |
+| Average Sales | Mean of the Sales column |
+| Product Categories | Count of unique Item Type values |
+| Outlet Types | Count of unique Outlet Type values |
+| Duplicate Records | Count of duplicated rows |
+| Average Item Visibility | Mean of the Item Visibility column |
+
+**Key calculations:**
+
+- Total Sales = `SUM(Sales)`
+- Average Sales = `MEAN(Sales)`
+- Total Records = `COUNT(rows)`
+- Product Categories = `NUNIQUE(Item Type)`
+- Outlet Types = `NUNIQUE(Outlet Type)`
+- Duplicate Records = `COUNT(duplicated rows)`
+
+## 5. Dashboard Preview
+
+The dashboard consolidates the major visualisations from the Python analysis into a single overview.
+
+![Supermarket Sales Dashboard](screenshots/dashboard.png)
+
+The dashboard includes:
+- Total sales by product category
+- Total sales by outlet type
+- Total sales by outlet location tier
+- Total sales by outlet size
+- Sales by outlet type and item fat content
+- Total sales by outlet establishment year
+- Sales by item type across outlet types
+- Item visibility versus sales
+- Distribution of sales
+- Total sales by item fat content
+
+## 6. Key Findings
+
+The analysis revealed the following patterns:
+
+1. **Leading product category:** Fruits and Vegetables generated the highest category sales, contributing approximately ₹178,124, followed closely by Snack Foods.
+
+2. **Outlet performance:** Supermarket Type1 recorded the highest sales among outlet types, generating approximately ₹787,550.
+
+3. **Location performance:** Tier 3 outlets recorded the highest total sales across the three outlet location tiers, contributing approximately ₹472,133.
+
+4. **Product fat content:** Low Fat products generated higher total sales than Regular products in the dataset.
+
+5. **Item visibility:** The correlation between Item Visibility and Sales was approximately -0.0013, indicating virtually no linear relationship between these two variables.
+
+## 7. Recommendations
+
+Based on the analysis, the following actions could be considered:
+
+1. **Prioritise high-performing categories:** Maintain product availability and inventory planning for leading categories such as Fruits and Vegetables and Snack Foods.
+
+2. **Evaluate outlet-level strategies:** Study the operational and product-mix characteristics of Supermarket Type1 outlets to understand the factors contributing to their higher sales.
+
+3. **Review product visibility strategies:** Since item visibility showed almost no linear correlation with sales, visibility improvements should be evaluated alongside other factors such as product category, pricing, and outlet characteristics.
+
+## 8. How to Use the Dashboard
+
+The dashboard is provided as a static visual summary of the analysis.
+
+- Open `screenshots/dashboard.png` for a quick overview.
+- Open `screenshots/dashboard.pdf` for a document-friendly version.
+- Refer to the Jupyter Notebook for the complete Python workflow, data preparation, statistical analysis, and individual visualisations.
+
+The charts are separate visualisations arranged together in a single dashboard layout. They are not interactive slicers or live-connected KPI cards.
+
+## 9. Limitations
+
+- The analysis is based on the available dataset and its recorded variables.
+- The dataset does not provide a transaction date suitable for a monthly or daily sales trend analysis.
+- Item visibility and sales correlation indicates linear association only and does not establish causation.
 
 ## Conclusion
 
-This project demonstrates how Python can be used to clean, analyze, and visualize supermarket sales data to identify meaningful business patterns.
+This project provided an opportunity to apply Python-based data cleaning, exploratory data analysis, descriptive statistics, correlation analysis, and data visualisation to a supermarket sales dataset.
 
-The analysis highlights differences in product category performance, outlet contributions, and sales distribution. It also shows that item visibility alone had virtually no linear relationship with sales in the analyzed dataset.
-
-Overall, the project strengthened practical skills in data cleaning, exploratory data analysis, statistical methods, Python programming, and communicating data-driven business insights.
-
-## Project Details
-
-- **Domain:** Retail and Business Analytics
-- **Tools:** Python, Pandas, NumPy, Matplotlib
-- **Environment:** Jupyter Notebook
-- **Program:** Sapphire IQ Data Analytics Internship
+The findings highlight differences in product category performance, outlet performance, and sales distribution, providing a foundation for data-driven business observations and recommendations.
