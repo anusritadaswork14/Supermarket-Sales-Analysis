@@ -32,8 +32,6 @@ The dataset includes the following fields:
 - Sales
 - Rating
 
-*Note: Confirm the final column list against the original dataset before committing this README. The notebook's missing-value output shows 12 fields, so the list above should be checked for the exact field names.*
-
 The analysis focused on:
 - Overall sales performance
 - Sales across product categories
@@ -132,7 +130,7 @@ The dashboard is provided as a static visual summary of the analysis.
 - Open `screenshots/dashboard.pdf` for a document-friendly version.
 - Refer to the Jupyter Notebook for the complete Python workflow, data preparation, statistical analysis, and individual visualisations.
 
-The charts are separate visualisations arranged together in a single dashboard layout. They are not interactive slicers or live-connected KPI cards.
+The charts are separate visualisations arranged together in a single dashboard layout. 
 
 ## 9. Limitations
 
@@ -142,6 +140,6 @@ The charts are separate visualisations arranged together in a single dashboard l
 
 ## Conclusion
 
-This project provided an opportunity to apply Python-based data cleaning, exploratory data analysis, descriptive statistics, correlation analysis, and data visualisation to a supermarket sales dataset.
+This project provided an opportunity to apply Python-based data cleaning, exploratory data analysis, descriptive statistics, correlation analysis and data visualisation to a supermarket sales dataset.
 
-The findings highlight differences in product category performance, outlet performance, and sales distribution, providing a foundation for data-driven business observations and recommendations.
+The findings highlight differences in product category performance, outlet performance and sales distribution, providing a foundation for data-driven business observations and recommendations.
