@@ -124,13 +124,32 @@ Based on the analysis, the following actions could be considered:
 
 ## 8. How to Use the Dashboard
 
-The dashboard is provided as a static visual summary of the analysis.
+The dashboard presents a consolidated visual summary of the Supermarket Sales Analysis performed using Python.
 
-- [Open Dashboard Image](screenshots/Supermarket_Sales_Dashboard.png) for a quick overview.
-- [Open Dashboard PDF](screenshots/Supermarket_Sales_Dashboard.pdf) for a document-friendly version.
-- Refer to the Jupyter Notebook [Open Jupyter Notebook](notebooks/Supermarket_Sales_Analysis_Final.ipynb) for the complete Python workflow, data preparation, statistical analysis, and individual visualisations.
+The dashboard can be viewed through the dashboard image or PDF provided in the `screenshots` folder.
 
-The charts are separate visualisations arranged together in a single dashboard layout. 
+**KPI metrics provide an overview of:**
+
+- Total Sales
+- Average Sales
+- Total Records
+- Product Categories
+- Outlet Types
+
+**Visual analysis areas allow users to explore:**
+
+- Total sales by product category.
+- Sales performance across outlet types.
+- Sales distribution across outlet location tiers.
+- Sales performance by outlet size.
+- Sales by outlet type and item fat content.
+- Sales trends by outlet establishment year.
+- Item type sales comparisons across outlet types.
+- Relationship between item visibility and sales.
+- Distribution of sales values.
+- Sales comparison between Low Fat and Regular products.
+
+Users can refer to the dashboard image for a quick overview or access the PDF for a document-friendly version. The Jupyter Notebook provides the complete Python workflow, including data preparation, descriptive statistics, exploratory data analysis, correlation analysis, and individual visualisations.
 
 ## 9. Limitations
 
