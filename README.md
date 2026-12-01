@@ -84,7 +84,7 @@ The following metrics were used to summarise the dataset:
 
 The dashboard consolidates the major visualisations from the Python analysis into a single overview.
 
-![Supermarket Sales Dashboard](screenshots/dashboard.png)
+![Supermarket Sales Dashboard](screenshots/Supermarket_Sales_Dashboard.png)
 
 The dashboard includes:
 - Total sales by product category
